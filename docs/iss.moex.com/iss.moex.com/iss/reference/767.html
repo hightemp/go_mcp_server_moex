@@ -1,0 +1,56 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/cci/info-nsd/securitybooks</h1>
+<pre>Сервисы корпоративной информации. Справочная информация по всем типам выпусков.</pre>
+<p>
+</p><dl>
+<dt>cci_securities_index (GET)</dt>
+<dd>
+<pre>Получить текущее состояние справочника возможных типов выпусков.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd-HH:ii:ss. В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks?updated_after=2024-06-25</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой начнётся вывод данных. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks?start=9</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

@@ -1,0 +1,103 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/cci/rating/history/companies/[company_id]</h1>
+<pre>Сервисы корпоративной информации. Архивные данные по рейтингам указанной организации. Доступен поиск по ID, inn, ogrn, tax_number компании. 
+Пример: https://iss.moex.com/iss/cci/rating/history/companies/27204 
+Пример: https://iss.moex.com/iss/cci/rating/history/companies/1037739085636</pre>
+<p>
+</p><dl>
+<dt>cci_rating_history_companies (GET)</dt>
+<dd>
+<pre>Получить архивные данные по рейтингам организаций.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>agency_id</dt>
+<dd>
+<p>
+</p><pre>Идентификатор рейтингового агентства.
+Пример: https://iss.moex.com/iss/cci/rating/history/companies?agency_id=6</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd-HH:ii:ss. 
+В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.
+Пример: https://iss.moex.com/iss/cci/rating/history/companies?updated_after=2024-12-26-15:00:00</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой начнётся вывод данных. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.
+Пример: https://iss.moex.com/iss/cci/rating/history/companies?start=483</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>cci_rating_history_companies.cursor (GET)</dt>
+<dd>
+<pre>Получить информацию о текущем состоянии постраничного вывода архивных данных по рейтингам организаций</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>agency_id</dt>
+<dd>
+<p>
+</p><pre>Идентификатор рейтингового агентства.
+Пример: https://iss.moex.com/iss/cci/rating/history/companies?agency_id=6</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd-HH:ii:ss. 
+В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.
+Пример: https://iss.moex.com/iss/cci/rating/history/companies?updated_after=2024-12-26-15:00:00</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой начнётся вывод данных. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.
+Пример: https://iss.moex.com/iss/cci/rating/history/companies?start=483</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

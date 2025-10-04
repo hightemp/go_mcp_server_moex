@@ -1,0 +1,150 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/history/engines/[engine]/markets/[market]/boards/[board]/yields</h1>
+<pre>Получить историю доходностей для всех бумаг на указанном режиме торгов отфильтрованных по дате.</pre>
+<p>
+</p><dl>
+<dt>history_yields (GET)</dt>
+<dd>
+<pre></pre>
+<h2>Arguments</h2>
+<dl>
+<dt>sort_order</dt>
+<dd>
+<p>
+</p><pre>Порядок сортировки.
+Доступные значения &#39;asc&#39; и &#39;desc&#39;.</pre>
+<strong>Default: </strong>asc<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>sort_order_desc</dt>
+<dd>
+<p>
+</p><pre>(Устарело)
+Порядок сортировки.
+Доступные значения Пусто и &#39;DESC&#39;.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>date</dt>
+<dd>
+<p>
+</p><pre>Дата за которую необходимо вывести данные. Формат: ГГГГ-ММ-ДД.</pre>
+<strong>Default: </strong>today<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>numtrades</dt>
+<dd>
+<p>
+</p><pre>Минимальное количество сделок с бумагой.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>interim</dt>
+<dd>
+<p>
+</p><pre>Показать промежуточные итоги торгов (только для валютного рынка)</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>security_collection</dt>
+<dd>
+<p>
+</p><pre>Фильтр по коллекции</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>assetcode</dt>
+<dd>
+<p>
+</p><pre>Фильтр по коду базового актива. 
+Только для Фьючерсов и опционов.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>sort_column</dt>
+<dd>
+<p>
+</p><pre>Поле по которому сортируются выдача данных.</pre>
+<strong>Default: </strong>secid<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>limit</dt>
+<dd>
+<p>
+</p><pre>Количество отдаваемых строк.
+Доступные значения: 100, 50, 20, 10, 5, 1</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>marketprice_board</dt>
+<dd>
+<p>
+</p><pre>Отдавать данные только для главного режима торгов бумаги.
+
+Возможные значения параметра:
+  1 - включить.
+
+Пример использования: https://iss.moex.com/iss/history/engines/stock/markets/bonds/securities?marketprice_board=1
+
+Работает только для engine = &#39;stock&#39; and market in (&#39;shares&#39;, &#39;bonds&#39;, &#39;foreignshares&#39;).
+Фильтрация по board и boardgroup должа быть отключена.
+Список режимов торгов - https://iss.moex.com/iss/securities?engine=stock поле marketprice_boardid.
+Обратите внимание, что запрос учитывает только актуальный главный режим торгов.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки (отсчет с нуля), с которой следует начать порцию возвращаемых данных (см. рук-во разработчика).
+Получение ответа без данных означает, что указанное значение превышает число строк, возвращаемых запросом.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>number<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

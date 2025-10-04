@@ -1,0 +1,143 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/history/statistics/markup/[markup_name]/[markup_type]</h1>
+<pre>Сложные финансовые инструменты исторический срез.</pre>
+<p>
+</p><dl>
+<dt>securities (GET)</dt>
+<dd>
+<pre>Маркировки финансовых инструментов</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>from</dt>
+<dd>
+<p>
+</p><pre>Дата в формате YYYY-MM-DD начиная с которой отдаются данные.
+!! Параметр обязателен для заполнения.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>till</dt>
+<dd>
+<p>
+</p><pre>Дата в формате YYYY-MM-DD которой будет заканчиваться интервал.
+Данный параметр должен быть больше или равен параметру till.
+!! Параметр обязателен для заполнения.
+</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>q</dt>
+<dd>
+<p>
+</p><pre>Фильтр по инструменту.
+Поиск ведется по следующим колонкам: ISIN, ISIN144A, SHORTNAME,  CFI, FINTOOLTYPE, SECURITYTYPE, SECURITYKIND, NRDCODE, REGNUMBER, FINTOOLID, SECID_MOEX.
+Минимальный размер поисковой строки - 3 символа.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки (отсчет с нуля), с которой следует начать порцию возвращаемых данных (см. рук-во разработчика).
+Получение ответа без данных означает, что указанное значение превышает число строк, возвращаемых запросом.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>number<br/>
+<p></p>
+</dd>
+<dt>limit</dt>
+<dd>
+<p>
+</p><pre>Количество строк в данных. Доступные значения: 1, 10, 20, 50, 100, 1000</pre>
+<strong>Default: </strong>100<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>securities.cursor (GET)</dt>
+<dd>
+<pre>История маркировки финансовых инструментов</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>from</dt>
+<dd>
+<p>
+</p><pre>Дата в формате YYYY-MM-DD начиная с которой отдаются данные.
+!! Параметр обязателен для заполнения.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>till</dt>
+<dd>
+<p>
+</p><pre>Дата в формате YYYY-MM-DD которой будет заканчиваться интервал.
+Данный параметр должен быть больше или равен параметру till.
+!! Параметр обязателен для заполнения.
+</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>q</dt>
+<dd>
+<p>
+</p><pre>Фильтр по инструменту.
+Поиск ведется по следующим колонкам: ISIN, ISIN144A, SHORTNAME,  CFI, FINTOOLTYPE, SECURITYTYPE, SECURITYKIND, NRDCODE, REGNUMBER, FINTOOLID, SECID_MOEX.
+Минимальный размер поисковой строки - 3 символа.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки (отсчет с нуля), с которой следует начать порцию возвращаемых данных (см. рук-во разработчика).
+Получение ответа без данных означает, что указанное значение превышает число строк, возвращаемых запросом.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>number<br/>
+<p></p>
+</dd>
+<dt>limit</dt>
+<dd>
+<p>
+</p><pre>Количество строк в данных. Доступные значения: 1, 10, 20, 50, 100, 1000</pre>
+<strong>Default: </strong>100<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>securities.columns (GET)</dt>
+<dd>
+<pre>Маркировки финансовых инструментов - Описание данных.</pre>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

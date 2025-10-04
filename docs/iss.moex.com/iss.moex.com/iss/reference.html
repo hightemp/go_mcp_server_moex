@@ -1,0 +1,1047 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+	<title>ISS Queries</title>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<p style="text-align:right;">v.0.14.1</p><h1>ISS Queries</h1>
+<dl>
+<dt><a href="./205">/iss/securities</a></dt>
+<dd>
+<p>Список бумаг торгуемых на московской бирже.</p>
+</dd>
+<dt><a href="./193">/iss/securities/[security]</a></dt>
+<dd>
+<p>Получить спецификацию инструмента.
+Например: https://iss.moex.com/iss/securities/IMOEX.xml
+</p>
+</dd>
+<dt><a href="./199">/iss/securities/[security]/indices</a></dt>
+<dd>
+<p>Список индексов в которые входит бумага</p>
+</dd>
+<dt><a href="./201">/iss/securities/[security]/aggregates</a></dt>
+<dd>
+<p>Агрегированные итоги торгов за дату по рынкам</p>
+</dd>
+<dt><a href="./543">/iss/index</a></dt>
+<dd>
+<p>Получить глобальные справочники ISS.
+Например: https://iss.moex.com/iss/index.xml
+</p>
+</dd>
+<dt><a href="./227">/iss/turnovers</a></dt>
+<dd>
+<p>Получить сводные обороты по рынкам.
+Например: https://iss.moex.com/iss/turnovers.xml
+</p>
+</dd>
+<dt><a href="./225">/iss/turnovers/columns</a></dt>
+<dd>
+<p>Получить описание полей для запросов оборотов по рынку/торговой системе.
+Например: https://iss.moex.com/iss/engines/stock/turnovers/columns.xml
+</p>
+</dd>
+<dt><a href="./403">/iss/engines/[engine]/markets/[market]/secstats</a></dt>
+<dd>
+<p>Промежуточные &#34;Итоги дня&#34;.
+Только для фондового рынка
+</p>
+</dd>
+<dt><a href="./413">/iss/engines/[engine]/turnovers</a></dt>
+<dd>
+<p>Получить текущее значение оборотов торговой сессии по рынкам торговой системы</p>
+</dd>
+<dt><a href="./399">/iss/engines/[engine]/markets/[market]/turnovers</a></dt>
+<dd>
+<p>Получить текущее значение оборота по рынку</p>
+</dd>
+<dt><a href="./405">/iss/engines/[engine]/markets/zcyc</a></dt>
+<dd>
+<p>Получить данные по кривой бескупонной доходности
+(Прекращены расчеты с 2018-01-03)</p>
+</dd>
+<dt><a href="./417">/iss/engines/[engine]/zcyc</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./499">/iss/history/otc/providers/nsd/markets</a></dt>
+<dd>
+<p>Обобщенные данные ОТС ПФИ и РЕПО - список рынков.</p>
+</dd>
+<dt><a href="./447">/iss/history/otc/providers/nsd/markets/[market]/daily</a></dt>
+<dd>
+<p>Ежедневные обобщенные данные ОТС ПФИ и РЕПО.</p>
+</dd>
+<dt><a href="./517">/iss/history/otc/providers/nsd/markets/[market]/monthly</a></dt>
+<dd>
+<p>Ежедневные обобщенные данные ОТС ПФИ и РЕПО.</p>
+</dd>
+<dt><a href="./391">/iss/engines</a></dt>
+<dd>
+<p>Получить доступные торговые системы.
+Например: https://iss.moex.com/iss/engines.xml
+</p>
+</dd>
+<dt><a href="./397">/iss/engines/[engine]</a></dt>
+<dd>
+<p>Получить описание и режим работы торговой системы.
+Например: https://iss.moex.com/iss/engines/stock.xml
+</p>
+</dd>
+<dt><a href="./411">/iss/engines/[engine]/markets/[market]/.*?orderbook/columns</a></dt>
+<dd>
+<p>Получить описание полей для запросов стакана котировок для рынка.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/orderbook/columns.xml
+</p>
+</dd>
+<dt><a href="./381">/iss/engines/[engine]/markets/[market]/.*?securities/columns</a></dt>
+<dd>
+<p>Получить описание полей для запросов публикуемых бумаг для рынка.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/securities/columns.xml
+</p>
+</dd>
+<dt><a href="./343">/iss/engines/[engine]/markets</a></dt>
+<dd>
+<p>Получить список рынков торговой системы.
+Например: https://iss.moex.com/iss/engines/stock/markets.xml
+</p>
+</dd>
+<dt><a href="./345">/iss/engines/[engine]/markets/[market]/.*?trades/columns</a></dt>
+<dd>
+<p>Получить описание полей для запроса сделок по рынку.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/trades/columns.xml
+</p>
+</dd>
+<dt><a href="./351">/iss/engines/[engine]/markets/[market]</a></dt>
+<dd>
+<p>Получить описание: словарь доступных режимов торгов, описание полей публикуемых таблиц данных и т.д.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares.xml
+</p>
+</dd>
+<dt><a href="./419">/iss/engines/[engine]/markets/[market]/securities</a></dt>
+<dd>
+<p>Получить таблицу инструментов торговой сессии по рынку в целом.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/securities.xml
+</p>
+</dd>
+<dt><a href="./347">/iss/engines/[engine]/markets/[market]/securities/[security]</a></dt>
+<dd>
+<p>Получить данные по конкретному инструменту рынка.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/securities/AFLT.xml
+</p>
+</dd>
+<dt><a href="./425">/iss/engines/[engine]/markets/[market]/securities/[security]/trades</a></dt>
+<dd>
+<p>Получить сделки по инструменту.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/securities/AFLT/trades.xml
+</p>
+</dd>
+<dt><a href="./357">/iss/engines/[engine]/markets/[market]/securities/[security]/orderbook</a></dt>
+<dd>
+<p>Получить стакан заявок по инструменту.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/securities/AFLT/orderbook.xml
+</p>
+</dd>
+<dt><a href="./317">/iss/engines/[engine]/markets/[market]/orderbook</a></dt>
+<dd>
+<p>Получить стаканы заявок всех инструментов рынка.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/orderbook.xml
+</p>
+</dd>
+<dt><a href="./379">/iss/engines/[engine]/markets/[market]/trades</a></dt>
+<dd>
+<p>Получить все сделки рынка.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/trades.xml
+</p>
+</dd>
+<dt><a href="./723">/iss/engines/[engine]/markets/[market]/boards</a></dt>
+<dd>
+<p>Получить справочник режимов торгов рынка.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/boards.xml
+</p>
+</dd>
+<dt><a href="./361">/iss/engines/[engine]/markets/[market]/boards/[board]</a></dt>
+<dd>
+<p>Получить описание режима торгов.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR.xml
+</p>
+</dd>
+<dt><a href="./353">/iss/engines/[engine]/markets/[market]/boards/[board]/securities</a></dt>
+<dd>
+<p>Получить таблицу инструментов по режиму торгов.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities.xml</p>
+</dd>
+<dt><a href="./359">/iss/engines/[engine]/markets/[market]/boards/[board]/securities/[security]</a></dt>
+<dd>
+<p>Получить данные по указанному инструменту на выбранном режиме торгов.</p>
+</dd>
+<dt><a href="./323">/iss/engines/[engine]/markets/[market]/boards/[board]/securities/[security]/trades</a></dt>
+<dd>
+<p>Получить все сделки указанного инструмента по выбранному режиму торгов.</p>
+</dd>
+<dt><a href="./371">/iss/engines/[engine]/markets/[market]/boards/[board]/securities/[security]/orderbook</a></dt>
+<dd>
+<p>Получить стакан котировок указанного инструмента по выбранному режиму торгов.</p>
+</dd>
+<dt><a href="./341">/iss/engines/[engine]/markets/[market]/securities/[security]/candles</a></dt>
+<dd>
+<p>Получить свечи указанного инструмента по дефолтной группе режимов.</p>
+</dd>
+<dt><a href="./389">/iss/engines/[engine]/markets/[market]/securities/[security]/candleborders</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./369">/iss/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities/[security]/candleborders</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./427">/iss/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities/[security]/candles</a></dt>
+<dd>
+<p>Получить свечи указанного инструмента по выбранной группе режимов торгов.</p>
+</dd>
+<dt><a href="./409">/iss/engines/[engine]/markets/[market]/boards/[board]/securities/[security]/candles</a></dt>
+<dd>
+<p>Получить свечи указанного инструмента по выбранному режиму торгов.</p>
+</dd>
+<dt><a href="./333">/iss/engines/[engine]/markets/[market]/boards/[board]/securities/[security]/candleborders</a></dt>
+<dd>
+<p>Получить период дат рассчитанных свечей.</p>
+</dd>
+<dt><a href="./325">/iss/engines/[engine]/markets/[market]/boards/[board]/trades</a></dt>
+<dd>
+<p>Получить все сделки по выбранному режиму торгов.</p>
+</dd>
+<dt><a href="./395">/iss/engines/[engine]/markets/[market]/boards/[board]/orderbook</a></dt>
+<dd>
+<p>Получить все лучшие котировки по выбранному режиму торгов.</p>
+</dd>
+<dt><a href="./393">/iss/engines/[engine]/markets/[market]/boardgroups</a></dt>
+<dd>
+<p>Получить справочник групп режимов торгов.</p>
+</dd>
+<dt><a href="./367">/iss/engines/[engine]/markets/[market]/boardgroups/[boardgroup]</a></dt>
+<dd>
+<p>Получить описание группы режимов торгов.</p>
+</dd>
+<dt><a href="./385">/iss/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities</a></dt>
+<dd>
+<p>Получить список всех инструментов, торгуемых на выбранной группе режимов торгов.</p>
+</dd>
+<dt><a href="./387">/iss/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities/[security]</a></dt>
+<dd>
+<p>Получить данные по указанному инструменту, торгуемому на выбранной группе режимов торгов.</p>
+</dd>
+<dt><a href="./329">/iss/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities/[security]/trades</a></dt>
+<dd>
+<p>Получить сделки выбранного инструмента, торгуемого на выбранной группе режимов торгов.</p>
+</dd>
+<dt><a href="./315">/iss/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities/[security]/orderbook</a></dt>
+<dd>
+<p>Получить лучшие заявки выбранного инструмента, торгуемого на выбранной группе режимов торгов.</p>
+</dd>
+<dt><a href="./355">/iss/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/trades</a></dt>
+<dd>
+<p>Получить сделки инструментов, торгуемых на выбранной группе режимов торгов.</p>
+</dd>
+<dt><a href="./313">/iss/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/orderbook</a></dt>
+<dd>
+<p>Получить лучшие заявки всех инструментов, торгуемых на выбранной группе режимов торгов.</p>
+</dd>
+<dt><a href="./461">/iss/history/engines/[engine]/markets/[market]/.*?listing/columns</a></dt>
+<dd>
+<p>Получить описание полей для запросов торгуемости бумаг (листинга)</p>
+</dd>
+<dt><a href="./489">/iss/history/engines/[engine]/markets/[market]/listing</a></dt>
+<dd>
+<p>Список неторгуемых инструментов с указанием интервалов торгуемости по режимам</p>
+</dd>
+<dt><a href="./459">/iss/history/engines/[engine]/markets/[market]/boards/[board]/listing</a></dt>
+<dd>
+<p>Получить данные по листингу бумаг в историческом разрезе по указанному режиму</p>
+</dd>
+<dt><a href="./479">/iss/history/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/listing</a></dt>
+<dd>
+<p>Получить данные по листингу бумаг в историческом разрезе по указанной группе режимов</p>
+</dd>
+<dt><a href="./519">/iss/history/engines/[engine]/markets/[market]/sessions</a></dt>
+<dd>
+<p>Список сессий доступных в итогах торгов. 
+Только для фондового рынка!</p>
+</dd>
+<dt><a href="./467">/iss/history/engines/[engine]/markets/[market]/sessions/[session]/securities</a></dt>
+<dd>
+<p>Получить историю по всем бумагам на рынке за одну дату.
+Например: https://iss.moex.com/iss/history/engines/stock/markets/index/securities.xml?date=2010-11-22</p>
+</dd>
+<dt><a href="./435">/iss/history/engines/[engine]/markets/[market]/sessions/[session]/securities/[security]</a></dt>
+<dd>
+<p>Получить историю по одной бумаге на рынке за интервал дат.</p>
+</dd>
+<dt><a href="./521">/iss/history/engines/[engine]/markets/[market]/session/[session]/boardgroups/[boardgroup]/securities</a></dt>
+<dd>
+<p>Получить историю торгов для всех бумаг на указанной группе режимов торгов за указанную дату.</p>
+</dd>
+<dt><a href="./469">/iss/history/engines/[engine]/markets/[market]/sessions/[session]/boardgroups/[boardgroup]/securities/[security]</a></dt>
+<dd>
+<p>Получить историю торгов для указанной бумаги на выбранной группе режимов торгов за указанный интервал дат.</p>
+</dd>
+<dt><a href="./529">/iss/history/engines/[engine]/markets/[market]/sessions/[session]/boards/[board]/securities</a></dt>
+<dd>
+<p>Получить историю торгов для всех бумаг на указанном режиме торгов отфильтрованных по дате.</p>
+</dd>
+<dt><a href="./445">/iss/history/engines/[engine]/markets/[market]/sessions/[session]/boards/[board]/securities/[security]</a></dt>
+<dd>
+<p>Получить историю торгов для указанной бумаги на указанном режиме торгов за указанный интервал дат.</p>
+</dd>
+<dt><a href="./441">/iss/history/engines/[engine]/markets/[market]/.*?[securities]/columns</a></dt>
+<dd>
+<p>Получить описание полей для запросов исторических данных по бумагам для рынка.</p>
+</dd>
+<dt><a href="./477">/iss/history/engines/stock/markets/shares/securities/changeover</a></dt>
+<dd>
+<p>Информация по техническому изменению торговых кодов</p>
+</dd>
+<dt><a href="./475">/iss/history/engines/stock/zcyc</a></dt>
+<dd>
+<p>История изменения параметров КБД (Кривая Бескупоной Доходности).</p>
+</dd>
+<dt><a href="./497">/iss/history/engines/[engine]/markets/[market]/securities</a></dt>
+<dd>
+<p>Получить историю по всем бумагам на рынке за одну дату.
+Например: https://iss.moex.com/iss/history/engines/stock/markets/index/securities.xml?date=2010-11-22</p>
+</dd>
+<dt><a href="./513">/iss/history/engines/[engine]/markets/[market]/yields</a></dt>
+<dd>
+<p>Получить историю рассчитанных доходностей для всех бумаг на указанном режиме торгов отфильтрованных по дате.</p>
+</dd>
+<dt><a href="./463">/iss/history/engines/[engine]/markets/[market]/dates</a></dt>
+<dd>
+<p>Получить даты, за которые доступны данные на указанных рынке и торговой системе.</p>
+</dd>
+<dt><a href="./439">/iss/history/engines/[engine]/markets/[market]/securities/[security]</a></dt>
+<dd>
+<p>Получить историю по одной бумаге на рынке за интервал дат.</p>
+</dd>
+<dt><a href="./501">/iss/history/engines/[engine]/markets/[market]/yields/[security]</a></dt>
+<dd>
+<p>Получить историю доходностей по одной бумаге на рынке за интервал дат.</p>
+</dd>
+<dt><a href="./433">/iss/history/engines/[engine]/markets/[market]/securities/[security]/dates</a></dt>
+<dd>
+<p>Получить интервал дат в истории для указанного рынка и бумаги.</p>
+</dd>
+<dt><a href="./503">/iss/history/engines/[engine]/markets/[market]/boards/[board]/dates</a></dt>
+<dd>
+<p>Получить интервал дат, доступных в истории для рынка по заданному режиму торгов.</p>
+</dd>
+<dt><a href="./491">/iss/history/engines/[engine]/markets/[market]/boards/[board]/securities</a></dt>
+<dd>
+<p>Получить историю торгов для всех бумаг на указанном режиме торгов отфильтрованных по дате.</p>
+</dd>
+<dt><a href="./443">/iss/history/engines/[engine]/markets/[market]/boards/[board]/yields</a></dt>
+<dd>
+<p>Получить историю доходностей для всех бумаг на указанном режиме торгов отфильтрованных по дате.</p>
+</dd>
+<dt><a href="./531">/iss/history/engines/[engine]/markets/[market]/boards/[board]/securities/[security]</a></dt>
+<dd>
+<p>Получить историю торгов для указанной бумаги на указанном режиме торгов за указанный интервал дат.</p>
+</dd>
+<dt><a href="./495">/iss/history/engines/[engine]/markets/[market]/boards/[board]/yields/[security]</a></dt>
+<dd>
+<p>Получить историю доходностей для указанной бумаги на указанном режиме торгов за указанный интервал дат.</p>
+</dd>
+<dt><a href="./457">/iss/history/engines/[engine]/markets/[market]/boards/[board]/securities/[security]/dates</a></dt>
+<dd>
+<p>Получить интервал дат в истории, за которые доступна указанная бумага на рынке на указанном режиме торгов.</p>
+</dd>
+<dt><a href="./465">/iss/history/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/dates</a></dt>
+<dd>
+<p>Получить интервал дат для указанной группы режимов торгов.</p>
+</dd>
+<dt><a href="./453">/iss/history/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities</a></dt>
+<dd>
+<p>Получить историю аукционов даркпул отфильтрованных по дате.</p>
+</dd>
+<dt><a href="./487">/iss/history/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities/[security]</a></dt>
+<dd>
+<p>Получить историю аукционов даркпул за интервал дат.</p>
+</dd>
+<dt><a href="./493">/iss/history/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities</a></dt>
+<dd>
+<p>Получить историю торгов для всех бумаг на указанной группе режимов торгов за указанную дату.</p>
+</dd>
+<dt><a href="./455">/iss/history/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/yields</a></dt>
+<dd>
+<p>Получить доходности торгов для всех бумаг на указанной группе режимов торгов за указанную дату.</p>
+</dd>
+<dt><a href="./483">/iss/history/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities/[security]</a></dt>
+<dd>
+<p>Получить историю торгов для указанной бумаги на выбранной группе режимов торгов за указанный интервал дат.</p>
+</dd>
+<dt><a href="./473">/iss/history/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/yields/[security]</a></dt>
+<dd>
+<p>Получить историю доходностей для указанной бумаги на выбранной группе режимов торгов за указанный интервал дат.</p>
+</dd>
+<dt><a href="./451">/iss/history/engines/[engine]/markets/[market]/boardgroups/[boardgroup]/securities/[security]/dates</a></dt>
+<dd>
+<p>Получить интервал дат для указанной бумаги на заданной группе режимов торгов.</p>
+</dd>
+<dt><a href="./247">/iss/archives/engines/[engine]/markets/[market]/[datatype]/years</a></dt>
+<dd>
+<p>Список годов, за которые существуют ссылки на файлы с архивом сделок и исторической биржевой информацией.
+datatype может принимать значения securities или trades.
+</p>
+</dd>
+<dt><a href="./249">/iss/archives/engines/[engine]/markets/[market]/[datatype]/[period]</a></dt>
+<dd>
+<p>Получить список ccылок на годовые/месячные/дневные файлы с архивом сделок и исторической биржевой информацией.
+datatype может принимать значения securities или trades.
+period может принимать значения yearly, monthly или daily.
+Помесячные данные доступны только за последние 30 дней.
+</p>
+</dd>
+<dt><a href="./253">/iss/archives/engines/[engine]/markets/[market]/[datatype]/years/[year]/months</a></dt>
+<dd>
+<p>Список месяцев в году, за которые существуют ссылки на файлы с архивом сделок и исторической биржевой информацией.
+datatype может принимать значения securities или trades.
+</p>
+</dd>
+<dt><a href="./181">/iss/securitygroups</a></dt>
+<dd>
+<p>Группы ценных бумаг</p>
+</dd>
+<dt><a href="./189">/iss/securitygroups/[securitygroup]</a></dt>
+<dd>
+<p>Группа ценных бумаг</p>
+</dd>
+<dt><a href="./187">/iss/securitygroups/[securitygroup]/collections</a></dt>
+<dd>
+<p>Коллекции ценных бумаг входящие в группу</p>
+</dd>
+<dt><a href="./185">/iss/securitygroups/[securitygroup]/collections/[collection]</a></dt>
+<dd>
+<p>Коллекция ценных бумаг входящие в группу</p>
+</dd>
+<dt><a href="./183">/iss/securitygroups/[securitygroup]/collections/[collection]/securities</a></dt>
+<dd>
+<p>Описание инструментов</p>
+</dd>
+<dt><a href="./763">/iss/statistics/engines/futures/promo</a></dt>
+<dd>
+<p>Суммарная комиссия по срочному рынку</p>
+</dd>
+<dt><a href="./111">/iss/statistics/engines/futures/markets/options/assets</a></dt>
+<dd>
+<p>Опционные серии</p>
+</dd>
+<dt><a href="./81">/iss/statistics/engines/futures/markets/options/assets/[asset]</a></dt>
+<dd>
+<p>Опционные серии</p>
+</dd>
+<dt><a href="./119">/iss/statistics/engines/futures/markets/options/assets/[asset]/volumes</a></dt>
+<dd>
+<p>Объем торгов для опционной серии</p>
+</dd>
+<dt><a href="./9">/iss/statistics/engines/futures/markets/options/assets/[asset]/optionboard</a></dt>
+<dd>
+<p>Доска опционов</p>
+</dd>
+<dt><a href="./145">/iss/statistics/engines/futures/markets/options/assets/[asset]/openpositions</a></dt>
+<dd>
+<p>Открытые позиции по опционной серии</p>
+</dd>
+<dt><a href="./49">/iss/statistics/engines/futures/markets/options/assets/[asset]/turnovers</a></dt>
+<dd>
+<p>Объем торгов для опционной серии</p>
+</dd>
+<dt><a href="./151">/iss/statistics/engines/futures/markets/forts/series</a></dt>
+<dd>
+<p>Список фьючерсов</p>
+</dd>
+<dt><a href="./173">/iss/statistics/engines/futures/markets/options/series</a></dt>
+<dd>
+<p>Опционные серии</p>
+</dd>
+<dt><a href="./43">/iss/statistics/engines/futures/markets/options/series/[series_name]/securities</a></dt>
+<dd>
+<p>Опционные серии</p>
+</dd>
+<dt><a href="./155">/iss/statistics/engines/futures/markets/[market]/openpositions</a></dt>
+<dd>
+<p>Список базовых активов для запроса открытых позиций для фьючерсов и опционов</p>
+</dd>
+<dt><a href="./59">/iss/statistics/engines/futures/markets/[market]/openpositions/[asset]</a></dt>
+<dd>
+<p>Список базовых активов для запроса открытых позиций для фьючерсов и опционов</p>
+</dd>
+<dt><a href="./95">/iss/statistics/complex/securities</a></dt>
+<dd>
+<p>Маркировка сложных финансовых инструментов</p>
+</dd>
+<dt><a href="./11">/iss/statistics/complex/securities/[security]</a></dt>
+<dd>
+<p>Маркировка сложных финансовых инструментов - Инструмент</p>
+</dd>
+<dt><a href="./153">/iss/statistics/engines/stock/markets/shares/correlations</a></dt>
+<dd>
+<p>Коэффициенты корелляции фондового рынка</p>
+</dd>
+<dt><a href="./169">/iss/statistics/engines/currency/markets/selt/rates</a></dt>
+<dd>
+<p>Курсы ЦБРФ</p>
+</dd>
+<dt><a href="./17">/iss/statistics/engines/stock/splits</a></dt>
+<dd>
+<p>Справочник дроблений и консолидаций бумаг фондового рынка</p>
+</dd>
+<dt><a href="./57">/iss/statistics/engines/stock/splits/[security]</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./45">/iss/statistics/engines/state/markets/repo/mirp</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./113">/iss/statistics/engines/state/markets/repo/dealers</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./69">/iss/statistics/engines/state/markets/repo/cboper</a></dt>
+<dd>
+<p>Средневзвешенные ставки по операциям центрального банка</p>
+</dd>
+<dt><a href="./27">/iss/statistics/engines/stock/deviationcoeffs</a></dt>
+<dd>
+<p>Показатели для определения критериев существенного отклонения</p>
+</dd>
+<dt><a href="./165">/iss/statistics/engines/stock/quotedsecurities</a></dt>
+<dd>
+<p>Cписок акций, по которым рассчитывается рыночная котировка</p>
+</dd>
+<dt><a href="./53">/iss/statistics/engines/stock/currentprices</a></dt>
+<dd>
+<p>Текущие цены бумаг</p>
+</dd>
+<dt><a href="./21">/iss/statistics/engines/stock/markets/bonds/monthendaccints</a></dt>
+<dd>
+<p>НКД на конец месяца</p>
+</dd>
+<dt><a href="./159">/iss/statistics/engines/stock/markets/index/analytics/columns</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./93">/iss/statistics/engines/stock/markets/index/bulletins</a></dt>
+<dd>
+<p>Бюллетени для индексов</p>
+</dd>
+<dt><a href="./35">/iss/statistics/engines/stock/markets/index/rusfar</a></dt>
+<dd>
+<p>RUSFAR расшифровка показателей</p>
+</dd>
+<dt><a href="./761">/iss/statistics/engines/stock/markets/index/rusfar/attributes</a></dt>
+<dd>
+<p>RUSFAR </p>
+</dd>
+<dt><a href="./37">/iss/statistics/engines/[engine]/securitieslisting</a></dt>
+<dd>
+<p>Таблица соответствия торгуемых ценных бумаг по режимам торгов</p>
+</dd>
+<dt><a href="./231">/iss/sitenews</a></dt>
+<dd>
+<p>Новости биржи</p>
+</dd>
+<dt><a href="./229">/iss/sitenews/[news_id]</a></dt>
+<dd>
+<p>Новость сайта</p>
+</dd>
+<dt><a href="./553">/iss/events</a></dt>
+<dd>
+<p>Мероприятия биржи</p>
+</dd>
+<dt><a href="./555">/iss/events/[event_id]</a></dt>
+<dd>
+<p>Контент мероприятия биржи</p>
+</dd>
+<dt><a href="./13">/iss/statistics/engines/stock/markets/bonds/aggregates</a></dt>
+<dd>
+<p>Агрегированные показатели рынка облигаций</p>
+</dd>
+<dt><a href="./19">/iss/statistics/engines/stock/markets/bonds/aggregates/columns</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./177">/iss/statistics/engines/stock/markets/index/analytics</a></dt>
+<dd>
+<p>Индексы фондового рынка</p>
+</dd>
+<dt><a href="./73">/iss/statistics/engines/stock/markets/index/analytics/[indexid]</a></dt>
+<dd>
+<p>Аналитические показатели за дату</p>
+</dd>
+<dt><a href="./141">/iss/statistics/engines/stock/markets/index/analytics/[indexid]/tickers</a></dt>
+<dd>
+<p>Список тикеров за все время торгов</p>
+</dd>
+<dt><a href="./89">/iss/statistics/engines/stock/markets/index/analytics/[indexid]/tickers/[ticker]</a></dt>
+<dd>
+<p>Информация по тикеру</p>
+</dd>
+<dt><a href="./105">/iss/statistics/engines/stock/capitalization</a></dt>
+<dd>
+<p>Капитализация фондового рынка</p>
+</dd>
+<dt><a href="./527">/iss/history/engines/stock/totals/boards</a></dt>
+<dd>
+<p>Список режимов обобщенной информации по фондовому рынку</p>
+</dd>
+<dt><a href="./449">/iss/history/engines/stock/totals/securities</a></dt>
+<dd>
+<p>Обобщенная информация по фондовому рынку</p>
+</dd>
+<dt><a href="./471">/iss/history/engines/stock/totals/boards/[board]/securities</a></dt>
+<dd>
+<p>Обобщенная информация по фондовому рынку по выбранному режиму</p>
+</dd>
+<dt><a href="./509">/iss/history/engines/stock/totals/boards/[board]/securities/[security]</a></dt>
+<dd>
+<p>Обобщенная информация по фондовому рынку по выбранному режиму и инструменту</p>
+</dd>
+<dt><a href="./697">/iss/rms/engines/[engine]/objects/irr</a></dt>
+<dd>
+<p>Индикаторы риска</p>
+</dd>
+<dt><a href="./621">/iss/rms/engines/[engine]/objects/settlementscalendar</a></dt>
+<dd>
+<p>Календарь расчетных дней</p>
+</dd>
+<dt><a href="./681">/iss/rms/engines/[engine]/objects/[object]</a></dt>
+<dd>
+<p>Минимальные ограничительные уровни ставок обеспечения и лимиты концентрации на срочном рынке</p>
+</dd>
+<dt><a href="./729">/iss/rms/engines/[engine]/objects/[object]</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./657">/iss/rms/engines/[engine]/objects/[object]</a></dt>
+<dd>
+<p>Статические параметры</p>
+</dd>
+<dt><a href="./691">/iss/rms/engines/[engine]/objects/[object]</a></dt>
+<dd>
+<p>Статические параметры по ключевым срокам</p>
+</dd>
+<dt><a href="./651">/iss/rms/engines/[engine]/objects/[object]</a></dt>
+<dd>
+<p>Параметры процентных фьючерсов</p>
+</dd>
+<dt><a href="./107">/iss/statistics/engines/state/rates</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./97">/iss/statistics/engines/state/rates/columns</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./71">/iss/statistics/engines/[engine]/derivatives/[report_name]</a></dt>
+<dd>
+<p>Еженедельные отчеты по валютным деривативам:
+
+numtrades - Информация о количестве договоров по инструментам, являющимся производными финансовыми инструментами (по валютным парам)
+participants - Информация о количестве лиц, имеющих открытые позиции по инструментам, являющимся производными финансовыми инструментами (по валютным парам)
+openpositions - Информация об открытых позициях по инструментам, являющимся производными финансовыми инструментами (по валютным парам)
+expirationparticipants - Информация о количестве лиц, имеющих открытые позиции по договорам, являющимся производными финансовыми инструментами (по срокам экспирации)
+expirationopenpositions - Информация об объеме открытых позиций по договорам, являющимся производными финансовыми инструментами (по срокам экспирации)
+</p>
+</dd>
+<dt><a href="./91">/iss/statistics/engines/[engine]/monthly/[report_name]</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./117">/iss/statistics/engines/currency/markets/fixing/[security]</a></dt>
+<dd>
+<p>Фиксинги Московской биржи</p>
+</dd>
+<dt><a href="./25">/iss/statistics/engines/futures/markets/indicativerates/securities</a></dt>
+<dd>
+<p>Индикативные курсы валют срочного рынка</p>
+</dd>
+<dt><a href="./63">/iss/statistics/engines/futures/markets/indicativerates/securities/[security]</a></dt>
+<dd>
+<p>Индикативный курс валют срочного рынка</p>
+</dd>
+<dt><a href="./5">/iss/statistics/engines/currency/markets/fixing</a></dt>
+<dd>
+<p>Фиксинги Московской биржи</p>
+</dd>
+<dt><a href="./167">/iss/statistics/engines/[engine]/markets/[market]</a></dt>
+<dd>
+<p>Курсы переоценки коллатеральных инструментов</p>
+</dd>
+<dt><a href="./85">/iss/statistics/engines/[engine]/markets/[market]/securities</a></dt>
+<dd>
+<p>Курсы переоценки коллатеральных инструментов</p>
+</dd>
+<dt><a href="./99">/iss/statistics/engines/[engine]/markets/[market]/securities/[security]</a></dt>
+<dd>
+<p>Курсы переоценки коллатеральных инструментов.
+Инструмент за интервал дат.
+</p>
+</dd>
+<dt><a href="./559">/iss/referencedata/engines/[engine]/markets/all/securitieslisting</a></dt>
+<dd>
+<p>Референс дата 2.0 - справочник торгуемости</p>
+</dd>
+<dt><a href="./557">/iss/referencedata/engines/stock/markets/all/securities</a></dt>
+<dd>
+<p>Референс дата 2.0 - Полный список инструментов</p>
+</dd>
+<dt><a href="./567">/iss/referencedata/engines/stock/markets/all/shorts</a></dt>
+<dd>
+<p>Референс дата 2.0 - Полный список инструментов</p>
+</dd>
+<dt><a href="./569">/iss/referencedata/engines/futures/markets/[market]/risks</a></dt>
+<dd>
+<p>Референс дата 2.0 -&gt; Срочный рынок -&gt; Риск параметры</p>
+</dd>
+<dt><a href="./563">/iss/referencedata/engines/futures/markets/[market]/params</a></dt>
+<dd>
+<p>Референс дата 2.0 -&gt; Срочный рынок -&gt; Инструменты</p>
+</dd>
+<dt><a href="./561">/iss/referencedata/engines/futures/markets/[market]/securities</a></dt>
+<dd>
+<p>Референс дата 2.0 -&gt; Срочный рынок -&gt; Инструменты</p>
+</dd>
+<dt><a href="./309">/iss/analyticalproducts/netflow2/securities</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./305">/iss/analyticalproducts/netflow2/securities/[security]</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./307">/iss/analyticalproducts/futoi/securities</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./311">/iss/analyticalproducts/futoi/securities/[security]</a></dt>
+<dd>
+<p></p>
+</dd>
+<dt><a href="./299">/iss/history/statistics/markup/[markup_name]/[markup_type]</a></dt>
+<dd>
+<p>Сложные финансовые инструменты исторический срез.</p>
+</dd>
+<dt><a href="./297">/iss/statistics/markup/[markup_name]/[markup_type]/[markup_view]</a></dt>
+<dd>
+<p>Сложные финансовые инструменты срез на текущую дату</p>
+</dd>
+<dt><a href="./237">/iss/sdfi/curves/[curveid]</a></dt>
+<dd>
+<p>Своп-кривые на рынке СПФИ</p>
+</dd>
+<dt><a href="./235">/iss/sdfi/curves</a></dt>
+<dd>
+<p>Своп-кривые на рынке СПФИ: справочник</p>
+</dd>
+<dt><a href="./733">/iss/cci/info-nsd/companies</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по организациям.</p>
+</dd>
+<dt><a href="./737">/iss/cci/info-nsd/companies/[company]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по организации. Пример: https://iss.moex.com/iss/cci/info-nsd/companies/43558</p>
+</dd>
+<dt><a href="./753">/iss/cci/reference/guides-treks</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по типам и категориям.</p>
+</dd>
+<dt><a href="./755">/iss/cci/reference/periods</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по периодам выхода отчётов.</p>
+</dd>
+<dt><a href="./757">/iss/cci/reference/nations</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по странам.</p>
+</dd>
+<dt><a href="./751">/iss/cci/reference/sources</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по источникам данных.</p>
+</dd>
+<dt><a href="./749">/iss/cci/accounting/[accounting_type]/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность заданного типа (msfo-short, msfo-full, rsbu).
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-short/reports</p>
+</dd>
+<dt><a href="./735">/iss/cci/accounting/[accounting_type]/periods/[period]/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность заданного типа (msfo-short, msfo-full, rsbu) за указанный период.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/periods/2024Y4Q/reports</p>
+</dd>
+<dt><a href="./745">/iss/cci/accounting/[accounting_type]/companies/[company]/periods/[period]/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность заданного типа (msfo-short, msfo-full, rsbu) по организации за указанный период. 
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-short/companies/3636/periods/2023Y4Q/reports</p>
+</dd>
+<dt><a href="./747">/iss/cci/accounting/[accounting_type]/companies/[company]/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность заданного типа (msfo-short, msfo-full, rsbu) по организации.
+Пример: https://iss.moex.com/iss/cci/accounting/rsbu/companies/1975/reports</p>
+</dd>
+<dt><a href="./739">/iss/cci/accounting/[accounting_type]/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёт заданного типа (msfo-short, msfo-full, rsbu).
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/reports/1615</p>
+</dd>
+<dt><a href="./743">/iss/cci/accounting/[accounting_type]/periods/[period]/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёт заданного типа (msfo-short, msfo-full, rsbu) за указанный период.
+Пример: https://iss.moex.com/iss/cci/accounting/rsbu/periods/2024Y4Q/reports/11719</p>
+</dd>
+<dt><a href="./759">/iss/cci/accounting/[accounting_type]/companies/[company]/periods/[period]/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёт заданного типа (msfo-short, msfo-full, rsbu) для указанной организации за указанный период.
+Пример: https://iss.moex.com/iss/cci/accounting/rsbu/companies/5459/period/2024Y4Q/reports/9941</p>
+</dd>
+<dt><a href="./741">/iss/cci/accounting/[accounting_type]/companies/[company]/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёт заданного типа (msfo-short, msfo-full, rsbu) для указанной организации.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-short/companies/42955/reports/12570</p>
+</dd>
+<dt><a href="./799">/iss/cci/reference/rating-books</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по типам рейтингов.</p>
+</dd>
+<dt><a href="./765">/iss/cci/reference/rating-levels</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по уровням рейтингов.</p>
+</dd>
+<dt><a href="./791">/iss/cci/reference/rating-books-rating-levels</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по уровням рейтингов в зависимости от их типа.</p>
+</dd>
+<dt><a href="./861">/iss/cci/rating/companies/[company_id]/securities</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные рейтинги выпусков для компании.</p>
+</dd>
+<dt><a href="./867">/iss/cci/rating/companies/[company_id]/securities/[security_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные рейтинги выпусков для компании. 
+Пример: https://iss.moex.com/iss/cci/rating/companies/1113/securities/RU000A1051U1 
+Пример: https://iss.moex.com/iss/cci/rating/companies/1113/securities/10075651</p>
+</dd>
+<dt><a href="./803">/iss/cci/rating/companies</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные рейтинги организаций.</p>
+</dd>
+<dt><a href="./785">/iss/cci/rating/companies/[company_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные рейтинги организации.
+Пример: https://iss.moex.com/iss/cci/rating/companies/1444</p>
+</dd>
+<dt><a href="./787">/iss/cci/rating/history/companies</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Архивные данные по рейтингам организаций.</p>
+</dd>
+<dt><a href="./771">/iss/cci/rating/history/companies/[company_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Архивные данные по рейтингам указанной организации. Доступен поиск по ID, inn, ogrn, tax_number компании. 
+Пример: https://iss.moex.com/iss/cci/rating/history/companies/27204 
+Пример: https://iss.moex.com/iss/cci/rating/history/companies/1037739085636</p>
+</dd>
+<dt><a href="./781">/iss/cci/rating/securities</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные рейтинги выпусков.</p>
+</dd>
+<dt><a href="./773">/iss/cci/rating/securities/[security_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные рейтинги указанного выпуска.
+Пример: https://iss.moex.com/iss/cci/rating/securities/10080491 
+Пример: https://iss.moex.com/iss/cci/rating/securities/RU000A0JNYN1</p>
+</dd>
+<dt><a href="./783">/iss/cci/rating/history/securities</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Архивные данные по рейтингам выпусков.</p>
+</dd>
+<dt><a href="./789">/iss/cci/rating/history/securities/[security_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Архивные данные по рейтингам указанного выпуска.
+Пример: https://iss.moex.com/iss/cci/rating/history/securities/10080917 
+Пример: https://iss.moex.com/iss/cci/rating/history/securities/RU000A0JNYN</p>
+</dd>
+<dt><a href="./767">/iss/cci/info-nsd/securitybooks</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по всем типам выпусков.</p>
+</dd>
+<dt><a href="./805">/iss/cci/info-nsd/securities</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Базовая информация по всем выпускам.</p>
+</dd>
+<dt><a href="./777">/iss/cci/info-nsd/securitybooks/[securitybook]/securities</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Детальная информация по выпускам одного типа.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities</p>
+</dd>
+<dt><a href="./795">/iss/cci/reporting/affiliates/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёты об аффилированных лицах.</p>
+</dd>
+<dt><a href="./779">/iss/cci/reporting/affiliates/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёт об аффилированных лицах.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/reports/14464</p>
+</dd>
+<dt><a href="./793">/iss/cci/reporting/affiliates/companies/[company]/periods/[period]/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёты об аффилированных лицах для указанной организации за указанный период.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/companies/7860/periods/2024Y4Q/reports</p>
+</dd>
+<dt><a href="./797">/iss/cci/reporting/affiliates/companies/[company]/periods/[period]/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёт об аффилированных лицах для указанной организации за указанный период.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/companies/39284/periods/2023Y2Q/reports/14909</p>
+</dd>
+<dt><a href="./801">/iss/cci/reporting/affiliates/periods/[period]/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёты об аффилированных лицах за указанный период.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/periods/2024Y2Q/reports</p>
+</dd>
+<dt><a href="./775">/iss/cci/reporting/affiliates/periods/[period]/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёт об аффилированных лицах за указанный период.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/periods/2023Y4Q/reports/15075</p>
+</dd>
+<dt><a href="./769">/iss/cci/reporting/affiliates/companies/[company]/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёты об аффилированных лицах для указанной организации.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/companies/788/reports</p>
+</dd>
+<dt><a href="./807">/iss/cci/reporting/affiliates/companies/[company]/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёт об аффилированных лицах для указанной организации.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/companies/1153/reports/16932</p>
+</dd>
+<dt><a href="./829">/iss/cci/rating/agg/companies</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные агрегированые рейтинги компаний</p>
+</dd>
+<dt><a href="./831">/iss/cci/rating/agg/companies/[company_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные агрегированые рейтинги компании. Доступен поиск по ID, inn, ogrn, tax_number компании. 
+Пример: https://iss.moex.com/iss/cci/rating/agg/companies/27204 
+Пример:https://iss.moex.com/iss/cci/rating/agg/companies/1022301606799</p>
+</dd>
+<dt><a href="./825">/iss/cci/reference/industry-codes</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные данные по отраслевой классификации.</p>
+</dd>
+<dt><a href="./835">/iss/cci/info/companies/industry-codes</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Список индустриальных кодов компаний.</p>
+</dd>
+<dt><a href="./827">/iss/cci/accounting/msfo-full/indicators</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность по МСФО индикаторам.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/indicators</p>
+</dd>
+<dt><a href="./823">/iss/cci/accounting/msfo-full/companies/[company]/indicators</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность зпо МСФО индикаторам для организации.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/companies/427/indicators</p>
+</dd>
+<dt><a href="./833">/iss/cci/accounting/msfo-full/indicators/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчет по МСФО индикаторам для заданного ID отчета.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/indicators/155</p>
+</dd>
+<dt><a href="./843">/iss/cci/reporting/corp-info/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность по корпоративной информации компании.
+Пример: https://iss.moex.com/iss/cci/reporting/corp-info/reports</p>
+</dd>
+<dt><a href="./841">/iss/cci/reporting/corp-info/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность по корпоративной информации компании для заданного ID отчета.
+Пример: https://iss.moex.com/iss/cci/reporting/corp-info/reports/11</p>
+</dd>
+<dt><a href="./845">/iss/cci/reporting/corp-info/companies/[company]/periods/[period]/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность по корпоративной информации для указанной организации за указанный период.
+Пример: https://iss.moex.com/iss/cci/reporting/corp-info/companies/952/periods/957/reports</p>
+</dd>
+<dt><a href="./839">/iss/cci/reporting/corp-info/companies/[company]/periods/[period]/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Данные определённого отчёта по корпоративной информации для указанной организации за указанный период.
+Пример: https://iss.moex.com/iss/cci/reporting/corp-info/companies/952/periods/957/reports/12</p>
+</dd>
+<dt><a href="./853">/iss/cci/reporting/corp-info/periods/[period]/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность по корпоративной информации компании за период.
+Пример: https://iss.moex.com/iss/cci/reporting/corp-info/periods/957/reports</p>
+</dd>
+<dt><a href="./849">/iss/cci/reporting/corp-info/periods/[period]/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёт по корпоративной информации компании за период.
+Пример: https://iss.moex.com/iss/cci/reporting/corp-info/periods/957/reports/12</p>
+</dd>
+<dt><a href="./837">/iss/cci/reporting/corp-info/companies/[company]/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчётность по корпоративной информации для организации.
+Пример: https://iss.moex.com/iss/cci/reporting/corp-info/companies/952/reports</p>
+</dd>
+<dt><a href="./851">/iss/cci/reporting/corp-info/companies/[company]/reports/[report_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Отчёт по корпоратинвой информации для организации.
+Пример: https://iss.moex.com/iss/cci/reporting/corp-info/companies/952/reports/12</p>
+</dd>
+<dt><a href="./855">/iss/cci/rating/agg/securities</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные агрегированные рейтинги выпусков.</p>
+</dd>
+<dt><a href="./847">/iss/cci/rating/agg/securities/[security_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Актуальные агрегированные рейтинги указанного выпуска.
+Пример: https://iss.moex.com/iss/cci/rating/agg/securities/10080491 
+Пример: https://iss.moex.com/iss/cci/rating/agg/securities/RU000A0JNYN1</p>
+</dd>
+<dt><a href="./859">/iss/cci/accounting/msfo-full/industry-indicators/reports</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Предоставление средних значений простых индикаторов МСФО по отраслевой классификации компаний. </p>
+</dd>
+<dt><a href="./857">/iss/cci/accounting/msfo-full/industry-indicators/reports/[indicator_id]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Предоставление средних значений простых индикаторов МСФО по отраслевой классификации компаний.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports/10 </p>
+</dd>
+<dt><a href="./881">/iss/cci/info/companies</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по организациям.</p>
+</dd>
+<dt><a href="./879">/iss/cci/info/companies/[company]</a></dt>
+<dd>
+<p>Сервисы корпоративной информации. Справочная информация по организации. Доступен поиск по идентификатору компанании, ИНН, ОГРН. 
+Пример: https://iss.moex.com/iss/cci/info/companies/43558 
+Пример: https://iss.moex.com/iss/cci/info/companies/3801022058 
+Пример: https://iss.moex.com/iss/cci/info/companies/1023800526056</p>
+</dd>
+</dl>
+
+
+</body></html>

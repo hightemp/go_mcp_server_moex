@@ -1,0 +1,115 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/cci/info/companies/industry-codes</h1>
+<pre>Сервисы корпоративной информации. Список индустриальных кодов компаний.</pre>
+<p>
+</p><dl>
+<dt>cci_company_industry (GET)</dt>
+<dd>
+<pre>Получить список индустриальных кодов компаний</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>code</dt>
+<dd>
+<p>
+</p><pre>Индустриальный код.
+Пример: https://iss.moex.com/iss/cci/info/companies/industry-codes?code=1590</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>company</dt>
+<dd>
+<p>
+</p><pre>ID, ИНН, ОГРН компании или налоговый номер компании</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd-HH:ii:ss. 
+В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой выводятся данные. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.
+Пример: https://iss.moex.com/iss/cci/info/companies/industry-codes?start=89</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>cci_company_industry.cursor (GET)</dt>
+<dd>
+<pre>Получить информацию о текущем состоянии постраничного вывода данных по индустриальным кодам компании.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>code</dt>
+<dd>
+<p>
+</p><pre>Индустриальный код.
+Пример: https://iss.moex.com/iss/cci/info/companies/industry-codes?code=1590</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>company</dt>
+<dd>
+<p>
+</p><pre>ID, ИНН, ОГРН компании или налоговый номер компании</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd HH:ii:ss. 
+В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой выводятся данные. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.
+Пример: https://iss.moex.com/iss/cci/info/companies/industry-codes?start=89</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

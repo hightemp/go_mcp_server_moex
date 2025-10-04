@@ -1,0 +1,214 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/index</h1>
+<pre>Получить глобальные справочники ISS.
+Например: https://iss.moex.com/iss/index.xml
+</pre>
+<p>
+</p><dl>
+<dt>engines (GET)</dt>
+<dd>
+<pre>Список доступных торговых систем</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>markets (GET)</dt>
+<dd>
+<pre>Справочник доступных рынков и их атрибуты.
+Описание дополнительных полей:
+  - is_otc - Внебиржевой рынок.
+  - has_history_files - Формируются файлы с итогами торгов.
+  - has_history_trades_files - Формируются файлы с реестрами сделок.
+  - has_trades - Есть сделки внутри дня.
+  - has_history - Есть итоги торгов.
+  - has_candles - Для рынка есть свечки.
+  - has_orderbook - Есть стаканы заявок.
+  - has_tradingsession - Наличие дополнительных сессий у рынка.
+  - has_extra_yields - Для рынка рассчитываются дополнительные доходности.
+  - has_delay - Для рынка не предусмотрена задержка данных.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>boards (GET)</dt>
+<dd>
+<pre>Справочник режимов торгов </pre>
+<h2>Arguments</h2>
+<dl>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>boardgroups (GET)</dt>
+<dd>
+<pre>Справочник групп режимов торгов.
+Расшифровка поля - &#34;category&#34; -&gt; https://iss.moex.com/iss/index/handbooks/boardgroups_category.xml</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>engine</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>is_traded</dt>
+<dd>
+<p>
+</p><pre>Показывать торгуемые только торгующиеся в настоящий момент группы режимов торгов:
+is_traded=1</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>durations (GET)</dt>
+<dd>
+<pre>Справочник доступных расчетных интервалов свечей в формате HLOCV</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>securitytypes (GET)</dt>
+<dd>
+<pre></pre>
+<h2>Arguments</h2>
+<dl>
+<dt>engine</dt>
+<dd>
+<p>
+</p><pre>Показывать типы инструментов для торговой системы.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>securitygroups (GET)</dt>
+<dd>
+<pre></pre>
+<h2>Arguments</h2>
+<dl>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>hide_inactive</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>securitygroups</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>trade_engine</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>securitycollections (GET)</dt>
+<dd>
+<pre></pre>
+<h2>Arguments</h2>
+<dl>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

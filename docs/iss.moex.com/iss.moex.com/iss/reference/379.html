@@ -1,0 +1,208 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/engines/[engine]/markets/[market]/trades</h1>
+<pre>Получить все сделки рынка.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/trades.xml
+</pre>
+<p>
+</p><dl>
+<dt>trades (GET)</dt>
+<dd>
+<pre>Перечень сделок</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>tradeno</dt>
+<dd>
+<p>
+</p><pre>Номер сделки, с которого следует начать возвращать данные.
+В данных возвращаются сделки начиная с номера переданной сделки переданого в параметре tradeno.
+Если необходимо начать со следующей сделки - используйте параметр &#34;next_trade=1&#34;.
+
+Сделки возвращаются в порядке их заключения. На срочном рынке номер более поздней сделки может быть менее номера предыдущей.
+</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>recno</dt>
+<dd>
+<p>
+</p><pre>Только для срочного рынка (FORTS + OPTIONS).
+Фильтрация по полю RECNO (в порядке заключения сделок).
+
+Заменяет собой фильтр tradeno.
+Если необходимо начать со следующей сделки - используйте параметр &#34;next_trade=1&#34;.
+</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>next_trade</dt>
+<dd>
+<p>
+</p><pre>Не включать текущую сделку в выдачу.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>securities</dt>
+<dd>
+<p>
+</p><pre>Фильтр-список инструментов. Получение данных производится только по инстурментам из списка securities. Например: securities=GAZP,AFLT,LKOH</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>limit</dt>
+<dd>
+<p>
+</p><pre>Количество строк в данных. Доступные значения: 1, 10, 100, 1000, 5000</pre>
+<strong>Default: </strong>5000<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>reversed</dt>
+<dd>
+<p>
+</p><pre>обратный порядок сортировки</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>previous_session</dt>
+<dd>
+<p>
+</p><pre>Сделки предыдущей сессии для forts и options рынков.
+И для индексов.
+</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки (отсчет с нуля), с которой следует начать порцию возвращаемых данных (см. рук-во разработчика).
+Получение ответа без данных означает, что указанное значение превышает число строк, возвращаемых запросом.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>number<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>dataversion (GET)</dt>
+<dd>
+<pre>Версионность данных.</pre>
+<h2>Arguments</h2>
+<dl>
+</dl>
+</dd>
+<dt>trades_yields (GET)</dt>
+<dd>
+<pre>Дополнительные доходности для сделок</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>tradeno</dt>
+<dd>
+<p>
+</p><pre>Номер сделки, с которого следует начать возвращать данные.
+В данных возвращаются сделки начиная с номера переданной сделки переданого в параметре tradeno.
+Если необходимо начать со следующей сделки - используйте параметр &#34;next_trade=1&#34;.
+
+Сделки возвращаются в порядке их заключения. На срочном рынке номер более поздней сделки может быть менее номера предыдущей.
+</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>recno</dt>
+<dd>
+<p>
+</p><pre>Только для срочного рынка (FORTS + OPTIONS).
+Фильтрация по полю RECNO (в порядке заключения сделок).
+
+Заменяет собой фильтр tradeno.
+Если необходимо начать со следующей сделки - используйте параметр &#34;next_trade=1&#34;.
+</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>next_trade</dt>
+<dd>
+<p>
+</p><pre>Не включать текущую сделку в выдачу.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>limit</dt>
+<dd>
+<p>
+</p><pre>Количество строк в данных. Доступные значения: 1, 10, 100, 1000, 5000</pre>
+<strong>Default: </strong>5000<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>reversed</dt>
+<dd>
+<p>
+</p><pre>Обратный порядок сортировки</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>securities</dt>
+<dd>
+<p>
+</p><pre>Фильтр-список инструментов. Получение данных производится только по инстурментам из списка securities. Например: securities=GAZP,AFLT,LKOH</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>yielddatetype</dt>
+<dd>
+<p>
+</p><pre>Тип доходности. Возможные значения
+- MBS
+- MATDATE
+- OFFERDATE</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>number<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

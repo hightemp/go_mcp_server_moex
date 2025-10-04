@@ -1,0 +1,120 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/securities</h1>
+<pre>Список бумаг торгуемых на московской бирже.</pre>
+<p>
+</p><dl>
+<dt>securities (GET)</dt>
+<dd>
+<pre>Список бумаг торгуемых на московской бирже.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>q</dt>
+<dd>
+<p>
+</p><pre>Поиск инструмента по части Кода, Названию, ISIN, Идентификатору Эмитента, Номеру гос.регистрации.
+Например: https://iss.moex.com/iss/securities.xml?q=MOEX
+
+Слова длиной менее трёх букв игнорируются. Если параметром передано два слова через пробел. То каждое должно быть длиной не менее трёх букв.
+</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>engine</dt>
+<dd>
+<p>
+</p><pre>Выдать бумаги торгуемые на engine.
+Список - https://iss.moex.com/iss/index.json?iss.only=trade_engines</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>is_trading</dt>
+<dd>
+<p>
+</p><pre>Выводить только торгуемые is_trading=1 или только не торгуемые бумаги - is_trading=0</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>market</dt>
+<dd>
+<p>
+</p><pre>Выдать бумаги торгуемые на рынке (market).
+Список - https://iss.moex.com/iss/index.json?iss.only=markets
+
+Лучшие результаты вместе с фильтром &#34;engine&#34;.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>group_by</dt>
+<dd>
+<p>
+</p><pre>Группировать выводимый результат по полю. Доступны значения group и type.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>limit</dt>
+<dd>
+<p>
+</p><pre>Количество выводимых инструментов (5, 10, 20,100)</pre>
+<strong>Default: </strong>100<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>group_by_filter</dt>
+<dd>
+<p>
+</p><pre>Фильтровать по типам group или type.
+Зависит от значения фильтра group_by</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки (отсчет с нуля), с которой следует начать порцию возвращаемых данных (см. рук-во разработчика).
+Получение ответа без данных означает, что указанное значение превышает число строк, возвращаемых запросом.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

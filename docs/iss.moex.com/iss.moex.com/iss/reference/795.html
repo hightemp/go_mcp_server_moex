@@ -1,0 +1,81 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/cci/reporting/affiliates/reports</h1>
+<pre>Сервисы корпоративной информации. Отчёты об аффилированных лицах.</pre>
+<p>
+</p><dl>
+<dt>cci_affiliates (GET)</dt>
+<dd>
+<pre>Получить список отчётов об аффилированных лицах.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd-HH:ii:ss. В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/reports?updated_after=2025-04-14-15:25:04</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой начнётся вывод данных. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/reports?start=49</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>cci_affiliates.cursor (GET)</dt>
+<dd>
+<pre>Получить информацию о текущем состоянии постраничного вывода данных по отчётам об аффилированных лицах.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd-HH:ii:ss. В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/reports?updated_after=2025-04-14-15:25:04</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой начнётся вывод данных. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.
+Пример: https://iss.moex.com/iss/cci/reporting/affiliates/reports?start=49</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

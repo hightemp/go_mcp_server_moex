@@ -1,0 +1,137 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/cci/accounting/msfo-full/industry-indicators/reports</h1>
+<pre>Сервисы корпоративной информации. Предоставление средних значений простых индикаторов МСФО по отраслевой классификации компаний. </pre>
+<p>
+</p><dl>
+<dt>cci_benchmarks (GET)</dt>
+<dd>
+<pre>Получить перечень отчётов по средним значениям простых индикаторов МСФО по отраслевой классификации компаний.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>sector_id</dt>
+<dd>
+<p>
+</p><pre>Идентификатор сектора.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports?sector_id=1590</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>parameter_id</dt>
+<dd>
+<p>
+</p><pre>Идентификатор показателя.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports?parameter_id=2287</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>period</dt>
+<dd>
+<p>
+</p><pre>Период, за который вышел отчёт. Может соответствовать году или кварталу.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports?period=960</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd-HH:ii:ss. 
+В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports?updated_after=2025-03-06-00:00:00</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой выводятся данные. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports?start=3</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>cci_benchmarks.cursor (GET)</dt>
+<dd>
+<pre>Получить информацию о текущем состоянии вывода перечня отчётов по средним значениям простых индикаторов МСФО по отраслевой классификации компаний.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>sector_id</dt>
+<dd>
+<p>
+</p><pre>Идентификатор сектора.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports?sector_id=1590</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>parameter_id</dt>
+<dd>
+<p>
+</p><pre>Идентификатор показателя.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports?parameter_id=2287</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>period</dt>
+<dd>
+<p>
+</p><pre>Период, за который вышел отчёт. Может соответствовать году или кварталу.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports?period=960</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd-HH:ii:ss. 
+В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports?updated_after=2025-03-06-00:00:00</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой выводятся данные. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.
+Пример: https://iss.moex.com/iss/cci/accounting/msfo-full/industry-indicators/reports?start=3</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

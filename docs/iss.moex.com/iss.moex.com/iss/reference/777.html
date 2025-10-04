@@ -1,0 +1,139 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/cci/info-nsd/securitybooks/[securitybook]/securities</h1>
+<pre>Сервисы корпоративной информации. Детальная информация по выпускам одного типа.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities</pre>
+<p>
+</p><dl>
+<dt>cci_securities_any (GET)</dt>
+<dd>
+<pre>Получить детальную информацию по выпускам одного типа.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>isin</dt>
+<dd>
+<p>
+</p><pre>Идентификатор выпусков БАЗИС.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities?isin=RU000A0JT6B2</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>security_id</dt>
+<dd>
+<p>
+</p><pre>Идентификатор выпусков БАЗИС.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities?security_id=10000131</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>q</dt>
+<dd>
+<p>
+</p><pre>Поиск организации по части названия/идентификатору компании.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities?q=СБЕР
+</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd-HH:ii:ss. 
+В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities?updated_after=2025-03-06-17:39:59</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой начнётся вывод данных. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.\nПример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities?start=101</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>cci_securities_any.cursor (GET)</dt>
+<dd>
+<pre>Получить информацию о текущем состоянии постраничного вывода данных по выпускам одного типа.</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>isin</dt>
+<dd>
+<p>
+</p><pre>Идентификатор выпусков БАЗИС.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities?isin=RU000A0JT6B2</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>security_id</dt>
+<dd>
+<p>
+</p><pre>Идентификатор выпусков БАЗИС.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities?security_id=10000131</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>q</dt>
+<dd>
+<p>
+</p><pre>Поиск организации по части названия/идентификатору компании.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities?q=СБЕР
+</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>updated_after</dt>
+<dd>
+<p>
+</p><pre>Фильтрация выводимых данных по дате и времени последнего обновления. Задаётся в формате YYYY-mm-dd-HH:ii:ss. 
+В выводе будут показаны только те записи, которые были изменены позже указанной даты и времени.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities?updated_after=2025-03-06-17:39:59</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки, с которой начнётся вывод данных. Значение указывается начиная с нуля. Если вывод пустой, значит указанное значение больше количества строк.
+Пример: https://iss.moex.com/iss/cci/info-nsd/securitybooks/bonds/securities?start=101</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

@@ -1,0 +1,461 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/engines/[engine]/markets/[market]/securities</h1>
+<pre>Получить таблицу инструментов торговой сессии по рынку в целом.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/securities.xml
+</pre>
+<p>
+</p><dl>
+<dt>securities (GET)</dt>
+<dd>
+<pre>Справочник полей таблицы со статическими данными торговой сессии рынка</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>marketprice_board</dt>
+<dd>
+<p>
+</p><pre>Отдавать данные только для главного режима торгов бумаги.
+
+Возможные значения параметра:
+  1 - включить.
+
+Пример использования: https://iss.moex.com/iss/engines/stock/markets/bonds/securities?marketprice_board=1
+
+Работает только для engine = &#39;stock&#39; and market in (&#39;shares&#39;, &#39;bonds&#39;, &#39;foreignshares&#39;).
+Фильтрация по board и boardgroup должа быть отключена.
+Список режимов торгов - https://iss.moex.com/iss/securities?engine=stock поле marketprice_boardid.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>primary_board</dt>
+<dd>
+<p>
+</p><pre>Показывать инструменты - только для главного режима торгов по бумаге.
+Фильтр работает только для фондового (stock) и валютного (currency) рынка.
+Будьте осторожны используя данный фильтр за пределами основных режимов торгов.
+Список главных режимов торгов: https://iss.moex.com/iss/securities/ колонка &#34;primary_boardid&#34;.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>index</dt>
+<dd>
+<p>
+</p><pre>Выводить акции из базы индекса.
+Только для фондового рынка.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>security_collection</dt>
+<dd>
+<p>
+</p><pre>Фильтр по коллекции</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>previous_session</dt>
+<dd>
+<p>
+</p><pre>Данные предыдущей сессии для forts и options рынков  </pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>securities</dt>
+<dd>
+<p>
+</p><pre>Фильтр-список инструментов. Получение данных производится только по инстурментам из списка securities. Например: securities=GAZP,AFLT,LKOH (не более 10 инструментов).</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>first</dt>
+<dd>
+<p>
+</p><pre>Отдать n первых строк</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>sort_column</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>sort_order</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong>asc<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>leaders</dt>
+<dd>
+<p>
+</p><pre>Лидеры торгов (только для futures/options)</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>nearest</dt>
+<dd>
+<p>
+</p><pre>Выводить фьючерсы с ближайшей датой погашения</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>assets</dt>
+<dd>
+<p>
+</p><pre>Фильтр по коду базового актива (только для срочного рынка). Колонка ASSETCODE.
+Пример: https://iss.moex.com/iss/engines/futures/markets/forts/securities?assets=EURRUBTOM,AFLT
+Ограничения: не более 5 типов бумаг.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>sectypes</dt>
+<dd>
+<p>
+</p><pre>Фильтр по типу инструмента (только для срочного и фондового рынков).
+Например:
+  - https://iss.moex.com/iss/engines/futures/markets/forts/securities?sectypes=ri,gz
+  - https://iss.moex.com/iss/engines/stock/markets/bonds/securities?sectypes=8
+Ограничения: не более 5 типов бумаг.
+!! Для срочного рынка устарело. Используйте фильтр &#34;assets&#34;.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>marketdata (GET)</dt>
+<dd>
+<pre>Данные с текущими значениями инструментов рынка</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>sort_order</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong>asc<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>marketprice_board</dt>
+<dd>
+<p>
+</p><pre>Отдавать данные только для главного режима торгов бумаги.
+
+Возможные значения параметра:
+  1 - включить.
+
+Пример использования: https://iss.moex.com/iss/engines/stock/markets/bonds/securities?marketprice_board=1
+
+Работает только для engine = &#39;stock&#39; and market in (&#39;shares&#39;, &#39;bonds&#39;, &#39;foreignshares&#39;).
+Фильтрация по board и boardgroup должа быть отключена.
+Список режимов торгов - https://iss.moex.com/iss/securities?engine=stock поле marketprice_boardid.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>primary_board</dt>
+<dd>
+<p>
+</p><pre>Показывать инструменты - только для главного режима торгов по бумаге.
+Фильтр работает только для фондового (stock) и валютного (currency) рынка.
+Будьте осторожны используя данный фильтр за пределами основных режимов торгов.
+Список главных режимов торгов: https://iss.moex.com/iss/securities/ колонка &#34;primary_boardid&#34;.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>index</dt>
+<dd>
+<p>
+</p><pre>Выводить акции из базы индекса.
+Только для фондового рынка.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>previous_session</dt>
+<dd>
+<p>
+</p><pre>Данные предыдущей сессии для forts и options рынков</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>first</dt>
+<dd>
+<p>
+</p><pre>Отдать n первых строк</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>sort_column</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>leaders</dt>
+<dd>
+<p>
+</p><pre>Лидеры торгов (только для futures/options и индексов фондового рынка)</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>nearest</dt>
+<dd>
+<p>
+</p><pre>Выводить фьючерсы с ближайшей датой погашения</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>assets</dt>
+<dd>
+<p>
+</p><pre>Фильтр по коду базового актива (только для срочного рынка). Колонка ASSETCODE.
+Пример: https://iss.moex.com/iss/engines/futures/markets/forts/securities?assets=EURRUBTOM,AFLT
+Ограничения: не более 5 типов бумаг.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>sectypes</dt>
+<dd>
+<p>
+</p><pre>Фильтр по типу инструмента (только для срочного и фондового рынков).
+Например:
+  - https://iss.moex.com/iss/engines/futures/markets/forts/securities?sectypes=ri,gz
+  - https://iss.moex.com/iss/engines/stock/markets/bonds/securities?sectypes=8
+Ограничения: не более 5 типов бумаг.
+!! Для срочного рынка устарело. Используйте фильтр &#34;assets&#34;.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>securities</dt>
+<dd>
+<p>
+</p><pre>Фильтр-список инструментов. Получение данных производится только по инстурментам из списка securities.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/securities?securities=GAZP,AFLT,LKOH
+Ограничение: 10 инструментов.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>seqnum</dt>
+<dd>
+<p>
+</p><pre>Номер обновления. Инкрементальный параметр, используется клиентскими приложениями для получения только обновлений данных.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>number<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+<dt>dataversion (GET)</dt>
+<dd>
+<pre>Версионность данных.</pre>
+<h2>Arguments</h2>
+<dl>
+</dl>
+</dd>
+<dt>marketdata_yields (GET)</dt>
+<dd>
+<pre>Доходности</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>sort_order</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong>asc<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>marketprice_board</dt>
+<dd>
+<p>
+</p><pre>Отдавать данные только для главного режима торгов бумаги.
+
+Возможные значения параметра:
+  1 - включить.
+
+Пример использования: https://iss.moex.com/iss/engines/stock/markets/bonds/securities?marketprice_board=1
+
+Работает только для engine = &#39;stock&#39; and market in (&#39;shares&#39;, &#39;bonds&#39;, &#39;foreignshares&#39;).
+Фильтрация по board и boardgroup должа быть отключена.
+Список режимов торгов - https://iss.moex.com/iss/securities?engine=stock поле marketprice_boardid.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>primary_board</dt>
+<dd>
+<p>
+</p><pre>Показывать инструменты - только для главного режима торгов по бумаге.
+Фильтр работает только для фондового (stock) и валютного (currency) рынка.
+Будьте осторожны используя данный фильтр за пределами основных режимов торгов.
+Список главных режимов торгов: https://iss.moex.com/iss/securities/ колонка &#34;primary_boardid&#34;.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>index</dt>
+<dd>
+<p>
+</p><pre>Выводить акции из базы индекса.
+Только для фондового рынка.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>previous_session</dt>
+<dd>
+<p>
+</p><pre>Данные предыдущей сессии для forts и options рынков</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>first</dt>
+<dd>
+<p>
+</p><pre>Отдать n первых строк</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>sort_column</dt>
+<dd>
+<p>
+</p><pre></pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>leaders</dt>
+<dd>
+<p>
+</p><pre>Лидеры торгов (только для futures/options и индексов фондового рынка)</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>nearest</dt>
+<dd>
+<p>
+</p><pre>Выводить фьючерсы с ближайшей датой погашения</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>assets</dt>
+<dd>
+<p>
+</p><pre>Фильтр по коду базового актива (только для срочного рынка). Колонка ASSETCODE.
+Пример: https://iss.moex.com/iss/engines/futures/markets/forts/securities?assets=EURRUBTOM,AFLT
+Ограничения: не более 5 типов бумаг.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>sectypes</dt>
+<dd>
+<p>
+</p><pre>Фильтр по типу инструмента (только для срочного и фондового рынков).
+Например:
+  - https://iss.moex.com/iss/engines/futures/markets/forts/securities?sectypes=ri,gz
+  - https://iss.moex.com/iss/engines/stock/markets/bonds/securities?sectypes=8
+Ограничения: не более 5 типов бумаг.
+!! Для срочного рынка устарело. Используйте фильтр &#34;assets&#34;.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>lang</dt>
+<dd>
+<p>
+</p><pre>Язык результата: ru или en</pre>
+<strong>Default: </strong>ru<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>securities</dt>
+<dd>
+<p>
+</p><pre>Фильтр-список инструментов. Получение данных производится только по инстурментам из списка securities.
+Например: https://iss.moex.com/iss/engines/stock/markets/shares/securities?securities=GAZP,AFLT,LKOH
+Ограничение: 10 инструментов.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>seqnum</dt>
+<dd>
+<p>
+</p><pre>Номер обновления. Инкрементальный параметр, используется клиентскими приложениями для получения только обновлений данных.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>number<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>

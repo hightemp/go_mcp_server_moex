@@ -1,0 +1,81 @@
+<html><head>
+<meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
+<style type="text/css" media="screen">
+body {
+font-family: 'trebuchet ms', sans-serif;
+margin: 0;
+padding: 0 4em;
+}
+dt {
+font-size: 1.8em;
+font-weight: bold;
+margin: 1.5em 0 0;
+padding: 0;
+}
+dd {
+color: #333;
+margin: 0 2em;
+padding: 0;
+}
+</style>
+</head>
+<body>
+<h1>/iss/engines/[engine]/markets/[market]/securities/[security]/candles</h1>
+<pre>Получить свечи указанного инструмента по дефолтной группе режимов.</pre>
+<p>
+</p><dl>
+<dt>candles (GET)</dt>
+<dd>
+<pre>Свечи в формате HLOCV</pre>
+<h2>Arguments</h2>
+<dl>
+<dt>start</dt>
+<dd>
+<p>
+</p><pre>Номер строки (отсчет с нуля), с которой следует начать порцию возвращаемых данных (см. рук-во разработчика).
+Получение ответа без данных означает, что указанное значение превышает число строк, возвращаемых запросом.</pre>
+<strong>Default: </strong>0<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>till</dt>
+<dd>
+<p>
+</p><pre>Дата, до которой выводить данные.
+Формат: ГГГГ-ММ-ДД ЧЧ:ММ:СС.</pre>
+<strong>Default: </strong>2037-12-31<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>from</dt>
+<dd>
+<p>
+</p><pre>Дата, начиная с которой необходимо начать выводить данные.
+Формат: ГГГГ-ММ-ДД ЧЧ:ММ:СС.</pre>
+<strong>Default: </strong><br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>interval</dt>
+<dd>
+<p>
+</p><pre>Интервал графика.</pre>
+<strong>Default: </strong>10<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+<dt>iss.reverse</dt>
+<dd>
+<p>
+</p><pre>Изменить порядок сортировки на обратный. Принимает значения true/false.</pre>
+<strong>Default: </strong>false<br/>
+<strong>Type: </strong>var<br/>
+<p></p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p></p>
+
+
+</body></html>
