@@ -71,3 +71,6 @@ make run ARGS="-transport sse -addr :8181"
     - Постраничность: limit, start
     - Сортировка и дополнительные фильтры: sort_order (asc|desc), sort_order_desc (устаревший), numtrades, sort_column, tradingsession, marketprice_board
     - Локализация: lang
+
+
+![](https://asdertasd.site/counter/go_mcp_server_moex)
